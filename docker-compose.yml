@@ -1,0 +1,6 @@
+services:
+  app:
+    image: registry.velkor.example/portail:latest
+    environment:
+      - DB_PASSWORD=FAKE-Pg-7hQ2xL9w
+      - ADMIN_EMAIL=it-admin@velkor.example
