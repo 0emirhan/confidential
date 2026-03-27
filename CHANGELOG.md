@@ -1,3 +1,4 @@
 - chore: bump deps (2026-03-06)
 - chore: bump deps (2026-03-12)
 - docs: typo (2026-03-17)
+- docs: typo (2026-03-24)
