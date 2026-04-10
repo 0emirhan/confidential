@@ -4,3 +4,4 @@
 - docs: typo (2026-03-24)
 - chore: bump deps (2026-03-30)
 - test: add fixture (2026-04-04)
+- style: format (2026-04-08)
