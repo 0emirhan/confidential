@@ -5,3 +5,4 @@
 - chore: bump deps (2026-03-30)
 - test: add fixture (2026-04-04)
 - style: format (2026-04-08)
+- test: add fixture (2026-04-12)
