@@ -6,3 +6,4 @@
 - test: add fixture (2026-04-04)
 - style: format (2026-04-08)
 - test: add fixture (2026-04-12)
+- docs: typo (2026-04-16)
