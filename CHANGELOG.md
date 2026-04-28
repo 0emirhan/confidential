@@ -7,3 +7,4 @@
 - style: format (2026-04-08)
 - test: add fixture (2026-04-12)
 - docs: typo (2026-04-16)
+- docs: clarify install (2026-04-25)
