@@ -1,7 +1,4 @@
 database:
   host: db-prod.velkor.example
   user: svc_velkor
-  password: FAKE-Pg-7hQ2xL9w
-mail:
-  relay: smtp.velkor.example
-  admin: it-admin@velkor.example
+  password: ${DB_PASSWORD}
