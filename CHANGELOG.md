@@ -8,3 +8,4 @@
 - test: add fixture (2026-04-12)
 - docs: typo (2026-04-16)
 - docs: clarify install (2026-04-25)
+- ci: tweak pipeline (2026-05-04)
