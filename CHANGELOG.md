@@ -10,3 +10,4 @@
 - docs: clarify install (2026-04-25)
 - ci: tweak pipeline (2026-05-04)
 - chore: bump deps (2026-05-05)
+- refactor: rename helper (2026-05-06)
