@@ -13,3 +13,4 @@
 - refactor: rename helper (2026-05-06)
 - test: add fixture (2026-05-07)
 - test: add fixture (2026-05-09)
+- docs: typo (2026-05-12)
