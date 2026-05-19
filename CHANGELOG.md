@@ -15,3 +15,4 @@
 - test: add fixture (2026-05-09)
 - docs: typo (2026-05-12)
 - docs: typo (2026-05-14)
+- ci: tweak pipeline (2026-05-17)
