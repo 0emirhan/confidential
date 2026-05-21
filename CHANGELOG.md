@@ -16,3 +16,4 @@
 - docs: typo (2026-05-12)
 - docs: typo (2026-05-14)
 - ci: tweak pipeline (2026-05-17)
+- docs: update changelog (2026-05-19)
