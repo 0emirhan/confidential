@@ -19,3 +19,4 @@
 - docs: update changelog (2026-05-19)
 - docs: clarify install (2026-05-21)
 - test: add fixture (2026-05-23)
+- docs: typo (2026-05-26)
