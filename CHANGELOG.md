@@ -22,3 +22,4 @@
 - docs: typo (2026-05-26)
 - docs: typo (2026-05-29)
 - style: format (2026-06-01)
+- docs: update changelog (2026-06-02)
