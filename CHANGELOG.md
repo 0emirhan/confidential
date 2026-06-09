@@ -25,3 +25,4 @@
 - docs: update changelog (2026-06-02)
 - ci: tweak pipeline (2026-06-04)
 - docs: clarify install (2026-06-06)
+- docs: update changelog (2026-06-09)
