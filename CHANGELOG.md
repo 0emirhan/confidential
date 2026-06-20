@@ -27,3 +27,4 @@
 - docs: clarify install (2026-06-06)
 - docs: update changelog (2026-06-09)
 - docs: update changelog (2026-06-09)
+- refactor: rename helper (2026-06-17)
