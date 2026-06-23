@@ -28,3 +28,4 @@
 - docs: update changelog (2026-06-09)
 - docs: update changelog (2026-06-09)
 - refactor: rename helper (2026-06-17)
+- docs: typo (2026-06-20)
