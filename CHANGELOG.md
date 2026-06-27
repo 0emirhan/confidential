@@ -30,3 +30,4 @@
 - refactor: rename helper (2026-06-17)
 - docs: typo (2026-06-20)
 - refactor: rename helper (2026-06-23)
+- ci: tweak pipeline (2026-06-24)
